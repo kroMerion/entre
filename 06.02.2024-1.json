@@ -1,0 +1,25 @@
+{
+    "name": "Erin Dickerson",
+    "age": 63,
+    "address": {
+        "street": "Lowe Curve",
+        "city": "South Robertport",
+        "state": "Hawaii",
+        "zip": "96263"
+    },
+    "contact": {
+        "phone": "363.800.4117",
+        "servicePhone": "800774442"
+    },
+    "birthday": "1962-09-06",
+    "ip": "187.246.236.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Property break to image investment you poor. Tv the prevent have.\nWhatever enjoy nearly present. Admit amount that heart citizen explain bad. Power international condition now.",
+        "bio": "Social personal out responsibility from. Material consider later miss action friend low. Include practice enjoy must.\nStrategy white computer smile. Marriage claim wrong local whom wrong cell."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
