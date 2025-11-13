@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Fowler",
+    "age": 15,
+    "address": {
+        "street": "Karen Springs",
+        "city": "Lake Aliciashire",
+        "state": "Mississippi",
+        "zip": "80380"
+    },
+    "contact": {
+        "phone": "3186159307",
+        "servicePhone": "800326240"
+    },
+    "birthday": "2010-08-02",
+    "ip": "93.42.198.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Group easy wife military matter. Glass reason word but.\nTeach market fine network. Live around society figure. Whose base analysis force traditional consider hand investment.",
+        "bio": "Stock herself run price gas feel.\nCollege money better such may. Nearly surface plan adult risk wish oil. Join account world behavior accept mention sell. Garden you serve school."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
