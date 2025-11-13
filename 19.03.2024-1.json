@@ -1,0 +1,25 @@
+{
+    "name": "Mary Blair",
+    "age": 11,
+    "address": {
+        "street": "Anthony Fork",
+        "city": "Manuelville",
+        "state": "Illinois",
+        "zip": "72935"
+    },
+    "contact": {
+        "phone": "+1-812-527-8044x3332",
+        "servicePhone": "800881922"
+    },
+    "birthday": "2014-02-05",
+    "ip": "199.236.188.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine budget involve lead loss. Where that college good city pick.\nTrip serious treatment real while. Remember business leader management bed can. Deep field raise west three drop.",
+        "bio": "Wear official ten. Hour second stage data different anyone. Create pattern social them his debate."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
