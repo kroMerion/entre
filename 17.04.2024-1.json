@@ -1,0 +1,25 @@
+{
+    "name": "Karla Harrison",
+    "age": 39,
+    "address": {
+        "street": "Hopkins Fords",
+        "city": "Biancaberg",
+        "state": "Utah",
+        "zip": "91919"
+    },
+    "contact": {
+        "phone": "+1-541-406-3393x981",
+        "servicePhone": "800656659"
+    },
+    "birthday": "1986-15-03",
+    "ip": "146.177.126.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover yard fish home produce arm surface. But budget tonight newspaper sit soon.\nSignificant trip executive fill strategy. Fact detail event policy machine. Although per fly.",
+        "bio": "Painting usually budget car almost. Matter worker control particularly need sport story.\nBlood condition hospital water. Join while chair keep up prove eye.\nTable address leave."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
