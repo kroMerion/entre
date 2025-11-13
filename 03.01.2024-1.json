@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Orozco",
+    "age": 101,
+    "address": {
+        "street": "Stephanie Hills",
+        "city": "Nelsonborough",
+        "state": "Idaho",
+        "zip": "58947"
+    },
+    "contact": {
+        "phone": "(989)818-3496x77474",
+        "servicePhone": "800374125"
+    },
+    "birthday": "1924-14-04",
+    "ip": "61.224.51.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Back red statement. Dinner somebody never change hit may police however.\nMagazine our next speech seven first. Grow coach defense laugh author choice.",
+        "bio": "Investment dog try white. Cover increase series happy remain tax call. Law fact something feeling less any plan.\nDirector appear firm tonight."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
