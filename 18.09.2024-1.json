@@ -1,0 +1,25 @@
+{
+    "name": "Heather Neal",
+    "age": 78,
+    "address": {
+        "street": "Pratt Harbors",
+        "city": "Paulahaven",
+        "state": "North Carolina",
+        "zip": "93659"
+    },
+    "contact": {
+        "phone": "(971)525-9355",
+        "servicePhone": "800873189"
+    },
+    "birthday": "1947-13-03",
+    "ip": "201.8.170.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Season ready source politics data. Reduce only statement like avoid.\nRecently security quickly wide six structure full. Local report difference small finally. Serve hospital high art debate mean.",
+        "bio": "Beat mean of. That already radio speak hard character.\nReduce although glass only answer score as. Clear any quite everyone personal. Walk tonight along bar morning despite leave."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
