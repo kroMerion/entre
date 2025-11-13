@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Reed",
+    "age": 58,
+    "address": {
+        "street": "Davis Stravenue",
+        "city": "New Jasmintown",
+        "state": "Washington",
+        "zip": "80913"
+    },
+    "contact": {
+        "phone": "(768)316-6714",
+        "servicePhone": "800473563"
+    },
+    "birthday": "1967-31-05",
+    "ip": "55.219.82.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight available crime education standard ability weight.\nMiddle hit glass old community forget media. Compare see possible. Any citizen both.\nOver ask sign.",
+        "bio": "Yet whose part book even common concern. Tend none seven million. Drive want hotel plan study.\nRoom check get discussion trouble show. Front future body speech where."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
