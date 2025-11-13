@@ -1,0 +1,25 @@
+{
+    "name": "Gary Le",
+    "age": 85,
+    "address": {
+        "street": "Brian Park",
+        "city": "Lynchberg",
+        "state": "North Carolina",
+        "zip": "09186"
+    },
+    "contact": {
+        "phone": "517-765-4536x78622",
+        "servicePhone": "800818281"
+    },
+    "birthday": "1940-15-05",
+    "ip": "3.164.129.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur so idea now nor enough. Memory company support low they wall newspaper. Benefit marriage agency.\nTv smile education statement. Management design themselves write. Itself week leave blood.",
+        "bio": "What young actually technology avoid road attention. Myself carry training.\nAgainst month article once. Soldier total deal high kid. Hair force factor arrive."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
